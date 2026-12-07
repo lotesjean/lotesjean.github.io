@@ -1,0 +1,713 @@
+/* LOTES JEAN LANTICSE */
+
+/* 1. GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+
+/* 2. BODY SETTINGS */
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background-color: #ffffff;
+
+    font-family: 'Raleway', sans-serif;
+    color: #312a26;
+}
+
+
+/* 3. HEADER */
+
+.header {
+    width: 85%;
+    height: 55px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    background-color: #ffffff;
+}
+
+
+/* WEBSITE LOGO */
+
+.logo {
+    float: left;
+
+    margin-top: 12px;
+
+    color: #96746b;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* NAVIGATION MENU */
+
+.navigation {
+    float: right;
+
+    margin-top: 20px;
+}
+
+.navigation a {
+    margin-left: 15px;
+
+    color: #312a26;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+
+/* 4. MAIN BANNER */
+
+.banner {
+    width: 100%;
+    height: 470px;
+
+    background-image: url("../IMAGES/banner-bg.jpg");
+    background-size: cover;
+    background-position: center;
+
+    background-color: #19100F;
+}
+
+
+/* BANNER TEXT */
+
+.banner-text {
+    width: 85%;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-top: 180px;
+
+    color: #fff;
+}
+
+.banner-text h1 {
+    margin: 0;
+
+    color: #c7a17a;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+/* FRESH TASTE DIFFERENT COLOR */
+
+.fresh-taste {
+    color: #fff;
+}
+
+.banner-text p {
+    font-size: 13px;
+}
+
+
+/* BANNER BUTTON */
+
+.banner-button {
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    background-color: #312a26;
+    color: #fff;
+
+    font-size: 12px;
+    text-decoration: none;
+}
+
+
+/* 5. MAIN CONTENT */
+
+.container {
+    width: 85%;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* 6. PROMOTIONAL CARDS */
+
+.ads-section {
+    width: 100%;
+
+    margin-top: 45px;
+
+    overflow: hidden;
+}
+
+
+/* ADVERTISEMENT BOX */
+
+.ads-box {
+    float: left;
+
+    width: 48%;
+    height: 230px;
+
+    margin-right: 2%;
+    margin-bottom: 15px;
+
+    position: relative;
+}
+
+
+/* SPACING FOR THE 4 ARTICLE IMAGES */
+
+.articles-section {
+    margin-top: 35px;
+}
+
+.article-gap {
+    margin-bottom: 18px;
+}
+
+
+/* ADVERTISEMENT IMAGE */
+
+.ads-box img {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* TEXT OVER IMAGE */
+
+.ads-text {
+    position: absolute;
+
+    left: 35px;
+    top: 65px;
+
+    color: #fff;
+}
+
+.article-text {
+    top: 60px;
+}
+
+.ads-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.ads-text a {
+    color: #fff;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+/* UNDERLINED READ MORE */
+
+.read-more {
+    text-decoration: underline;
+}
+
+
+/* 7. SECTION TITLES */
+
+.section-title {
+    margin-top: 55px;
+    margin-bottom: 25px;
+
+    text-align: center;
+}
+
+
+/* SMALL SECTION TEXT */
+
+.section-title p {
+    margin: 0;
+
+    color: #c7a17a;
+
+    font-size: 13px;
+}
+
+/* ITALIC TEXT */
+
+.italic-text {
+    font-style: italic;
+}
+
+
+/* SECTION HEADING */
+
+.section-title h2 {
+    margin-top: 5px;
+    margin-bottom: 0;
+
+    color: #312a26;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+}
+
+/* COLORED UNDERLINE */
+
+.underline-heading {
+    display: inline-block;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #c7a17a;
+}
+
+
+/* 8. MERCHANDISE PRODUCTS */
+
+.product-section {
+    width: 100%;
+
+    margin-bottom: 15px;
+
+    overflow: hidden;
+}
+
+
+/* PRODUCT BOX */
+
+.product-box {
+    float: left;
+
+    width: 23%;
+
+    margin-right: 2%;
+}
+
+
+/* PRODUCT IMAGE */
+
+.product-box img {
+    width: 100%;
+    height: 220px;
+}
+
+
+/* PRODUCT NAME */
+
+.product-box h4 {
+    margin-top: 5px;
+    margin-bottom: 3px;
+
+    color: #312a26;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+}
+
+
+/* PRODUCT STARS */
+
+.product-box p {
+    margin: 0;
+
+    color: #96746b;
+
+    font-size: 10px;
+}
+
+
+/* PRODUCT PRICE */
+
+.product-box span {
+    font-size: 12px;
+}
+
+
+/* 9. DISCOUNT BANNER */
+
+.discount-banner {
+    width: 100%;
+    height: 260px;
+
+    margin-top: 45px;
+
+    background-image: url("../IMAGES/discount-img.jpg");
+    background-size: cover;
+    background-position: center;
+
+    background-color: #19100F;
+
+    text-align: center;
+}
+
+
+/* DISCOUNT TEXT */
+
+.discount-text {
+    padding-top: 65px;
+
+    color: #fff;
+}
+
+.discount-text p {
+    color: #c7a17a;
+
+    font-size: 13px;
+}
+
+/* SMALL SPACE BELOW DISCOUNT HEADING */
+
+.discount-heading {
+    margin-top: 5px;
+    margin-bottom: 12px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 27px;
+}
+
+.discount-text h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 27px;
+}
+
+
+/* DISCOUNT BUTTON */
+
+.discount-text a {
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    background-color: #c7a17a;
+    color: #fff;
+
+    font-size: 11px;
+    text-decoration: none;
+}
+
+/* WHITE BUTTON WITH DARK TEXT */
+
+.view-btn {
+    background-color: #ffffff;
+    color: #312a26;
+    font-weight: bold;
+}
+
+
+/* 10. RESERVATION FORM */
+
+.reservation-box {
+    width: 100%;
+
+    padding: 20px;
+
+    background-color: #f2f2f2;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* LEFT SIDE OF FORM */
+
+.reservation-left {
+    float: left;
+
+    width: 48%;
+}
+
+
+/* RIGHT SIDE OF FORM */
+
+.reservation-right {
+    float: right;
+
+    width: 48%;
+}
+
+
+/* FORM LABELS */
+
+.reservation-box label {
+    display: block;
+
+    margin-top: 13px;
+    margin-bottom: 5px;
+
+    color: #312a26;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* FORM INPUTS */
+
+.form-input {
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #eeeeee;
+
+    background-color: #fff;
+
+    box-sizing: border-box;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+}
+
+
+/* ADDITIONAL REQUEST */
+
+.reservation-right textarea {
+    width: 100%;
+    height: 140px;
+
+    padding: 10px;
+
+    border: 1px solid #eeeeee;
+
+    background-color: #fff;
+
+    box-sizing: border-box;
+}
+
+
+/* FORM SUBHEADINGS */
+
+.reservation-box h4 {
+    margin-top: 18px;
+    margin-bottom: 10px;
+
+    color: #312a26;
+
+    font-family: 'Oswald', sans-serif;
+
+    text-align: center;
+}
+
+
+/* RESERVATION TIME IN ONE LINE */
+
+.time-options {
+    text-align: center;
+
+    font-size: 11px;
+}
+
+.time-options label {
+    display: inline;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-right: 12px;
+    font-weight: normal;
+}
+
+
+/* PAYMENT IMAGE */
+
+.payment-image {
+    display: block;
+
+    width: 150px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* PAYMENT DESCRIPTION */
+
+.reservation-right p {
+    text-align: center;
+
+    font-size: 11px;
+}
+
+.accepted-cards {
+    font-weight: bold;
+}
+
+
+/* TERMS AND CONDITIONS IN ONE LINE */
+
+.terms {
+    margin-top: 12px;
+
+    font-size: 11px;
+}
+
+.terms label {
+    display: inline;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+
+/* SEND BUTTON */
+
+.reservation-box button {
+    width: 100%;
+
+    margin-top: 12px;
+    padding: 11px;
+
+    border: none;
+
+    background-color: #c7a17a;
+    color: #312a26;
+
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
+}
+
+
+/* 11. FOOTER */
+
+.footer {
+    width: 100%;
+
+    margin-top: 45px;
+
+    padding-top: 30px;
+    padding-bottom: 15px;
+
+    background-image: url("../IMAGES/footer-img.jpg");
+    background-size: cover;
+    background-position: center;
+
+    background-color: #19100F;
+
+    color: #fff;
+}
+
+
+/* FOOTER CONTENT */
+
+.footer-content {
+    width: 85%;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    overflow: hidden;
+}
+
+
+/* FOOTER COLUMNS */
+
+.footer-box {
+    float: left;
+
+    width: 23%;
+
+    margin-right: 2%;
+}
+
+
+/* FOOTER HEADINGS */
+
+.footer-box h3 {
+    color: #c7a17a;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+}
+
+
+/* FOOTER TEXT */
+
+.footer-box p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* FOOTER EMAIL INPUT */
+
+.footer-box input {
+    width: 65%;
+
+    padding: 7px;
+}
+
+
+/* FOOTER SEARCH BUTTON */
+
+.footer-box button {
+    padding: 7px;
+
+    border: none;
+
+    background-color: #c7a17a;
+    color: #312a26;
+}
+
+
+/* 12. FOOTER BOTTOM */
+
+.footer-bottom {
+    width: 85%;
+
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #96746b;
+
+    overflow: hidden;
+}
+
+
+/* FOOTER LOGO */
+
+.footer-logo {
+    float: left;
+
+    color: #fff;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* SOCIAL MEDIA ICONS */
+
+.social-icons {
+    text-align: center;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+
+/* COPYRIGHT TEXT */
+
+.copyright {
+    float: right;
+
+    color: #fff;
+
+    font-size: 11px;
+}
